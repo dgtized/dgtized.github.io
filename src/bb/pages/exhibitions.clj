@@ -12,7 +12,7 @@
 
 (def projects
   [{:project "\"Scanner Persistence Error\""
-    :description "Stationary LED column that creates persistence of vision images and words when an observer moves their eyes or head from side to side."
+    :description "Stationary LED column that reveals hidden images and words when an observer moves their eyes from side to side."
     :exhibitions
     [{:event (he/link-to "https://articastl.com" "Artica")
       :date "October 3-4, 2026" :place "St. Louis, MO"}]}
