@@ -12,7 +12,8 @@
 
 (def projects
   [{:project "\"Scanner Persistence Error\""
-    :description "Stationary LED column that reveals hidden images and words when an observer moves their eyes from side to side."
+    :description "Stationary LED column that reveals hidden images and words
+    when an observer moves their eyes from side to side."
     :exhibitions
     [{:event (he/link-to "https://articastl.com" "Artica")
       :date "October 3-4, 2026" :place "St. Louis, MO"}]}
@@ -26,7 +27,9 @@
                          "Mayor's Mardi Gras Ball 2026")
       :date "February 13th, 2026" :place "St. Louis, MO"}]}
    {:project "\"Sounds of the Nine Realms\""
-    :description "A tree canopy made from mechanical linkages with an ensemble of synthesizers mounted to the branches. Each synth reacts to participants presence and allows them to to change the generative soundscape."
+    :description "A tree canopy made from mechanical linkages with an ensemble
+    of synthesizers mounted to the branches. Each synth reacts to participants
+    presence and allows them to to change the generative soundscape."
     :video "video/songs-of-the-nine-realms-inside-garage.mp4"
     :image "photos/songs-of-the-nine-realms-1-1024x768.jpg"
     :exhibitions
